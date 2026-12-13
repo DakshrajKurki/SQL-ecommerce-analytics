@@ -1,0 +1,11 @@
+check_name,informational,failing_rows
+orders: order_id is unique,0,0
+fct_orders: one row per order,0,0
+order_items: every item has a known order,0,0
+order_items: price is positive,0,0
+reviews: score between 1 and 5,0,0
+delivered orders missing a delivery date,1,8
+delivered before purchase,1,0
+orders with no items (mostly canceled/unavailable),1,775
+orders with more than one review (deduplicated in marts),1,547
+paid value differs from items + freight by > R$1,1,309
