@@ -1,0 +1,5 @@
+data/
+export/
+__pycache__/
+*.duckdb
+.venv/
